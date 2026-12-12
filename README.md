@@ -42,7 +42,7 @@ negocios.
 Experiencia interactiva para encender velas digitales, personalizarlas y crear
 un camino de luz con animaciones y efectos visuales.
 
-### Post Stick (https://github.com/stiven11027/post-stick.git)
+### [Post Stick](https://github.com/stiven11027/post-stick.git)
 
 Tienda virtual demostrativa para web y Android, con catálogo, carrito, pedidos,
 personalización y una arquitectura separada para datos de prueba.
